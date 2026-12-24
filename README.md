@@ -1,13 +1,13 @@
 # ⏱️ Focus Time
 
-> A minimal Pomodoro-style focus timer.
+> A Pomodoro focus timer.
 
-## Features
-- Pick focus and break lengths
+## What it does
+- Set the study time, short break, long break and number of rounds
 - Start, pause and reset
-- Remembers your last settings
+- Your settings are saved on the device
 
-## Tech
+## Built with
 Flutter · GetX · shared_preferences
 
 ## Run it
